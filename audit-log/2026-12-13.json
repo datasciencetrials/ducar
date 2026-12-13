@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-13",
+  "repo": "ducar",
+  "url": "https://datasciencetrials.github.io/ducar/",
+  "technical": {
+    "httpStatus": 200,
+    "loadFailed": false,
+    "pageRendered": true,
+    "bodyTextLength": 480,
+    "consoleErrors": [],
+    "brokenImages": [],
+    "hashLinksFound": [
+      "#exhaustive-root"
+    ],
+    "chartElementCount": 45
+  },
+  "accuracy": {
+    "extractedFigures": [],
+    "discrepancies": []
+  },
+  "consistency": {
+    "districtList": null,
+    "notes": [
+      "roads: no audit-log available yet for comparison",
+      "traffic: no audit-log available yet for comparison",
+      "uganda_network_traffic: no audit-log available yet for comparison",
+      "kee_dashboard: no audit-log available yet for comparison"
+    ]
+  }
+}
